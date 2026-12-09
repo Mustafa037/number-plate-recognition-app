@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest>=8.0
+httpx>=0.27
+onnx>=1.16
+onnxslim>=0.1

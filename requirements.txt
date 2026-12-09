@@ -1,5 +1,9 @@
-streamlit
-ultralytics
-opencv-python-headless
-pillow
-numpy
+ultralytics>=8.3
+opencv-python-headless>=4.9
+onnxruntime>=1.18
+pillow>=10.0
+numpy>=1.26
+streamlit>=1.35
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
