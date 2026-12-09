@@ -1,0 +1,9 @@
+{
+  "note": "Paid-tier (standard) prices in USD per 1M tokens, used only for the equivalent-cost column; runs use the free tier. Output includes thinking tokens.",
+  "source": "https://aistudio.google.com/docs/pricing",
+  "checked": "2026-12-03",
+  "models": {
+    "gemini-3.1-flash-lite": {"input": 0.25, "output": 1.50},
+    "gemini-3.5-flash-lite": {"input": 0.30, "output": 2.50}
+  }
+}
