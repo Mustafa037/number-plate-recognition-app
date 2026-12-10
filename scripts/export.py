@@ -23,7 +23,7 @@ def main() -> None:
     a = ap.parse_args()
 
     for key, pt in MODELS.items():
-        out = YOLO(str(pt)).export(format="onnx", imgsz=a.imgsz, simplify=True, dynamic=False)
+        out = YOLO(str(pt)).export(format="onnx", imgsz=a.imgsz, simplify=True, dynamic=True)
         print(f"{key}: {out}")
         if a.openvino_int8:
             data = a.data_det if key == "det" else a.data_ocr
